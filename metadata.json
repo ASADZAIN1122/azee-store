@@ -1,0 +1,6 @@
+{
+  "name": "AZEE STORE",
+  "description": "SHAPE WHO YOU ARE. Premium streetwear designed and made in Pakistan. Limited drops, oversized silhouettes, minimal design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
